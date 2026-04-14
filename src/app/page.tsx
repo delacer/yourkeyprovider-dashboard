@@ -132,7 +132,7 @@ const chartData = await db.select({
                 recentPayments.map((payment) => (
                   <div key={payment.id} className="flex items-center justify-between border-b border-slate-100 pb-3 last:border-0">
                     <div>
-                      <p className="text-sm font-semibold text-slate-800">{payment.clientName || 'Unknown Client'}</p>
+                      <p className="text-sm font-semibold text-slate-800">{payment.clientName || 'General Service'}</p>
                       <p className="text-xs text-slate-500">{payment.date?.toLocaleDateString('en-ZA')}</p>
                     </div>
                     <span className="font-mono font-bold text-green-600">
